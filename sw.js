@@ -1,10 +1,9 @@
 /* NaimBH.com service worker — fast repeat visits + offline support */
-const VERSION = 'naimbh-v21';
+const VERSION = 'naimbh-v22';
 const SHELL = [
-  '/', '/dev/', '/offline.html', '/site.webmanifest',
+  '/', '/offline.html', '/site.webmanifest',
   '/favicon.svg', '/favicon.ico', '/icon-192.png', '/icon-512.png', '/logo.svg',
-  '/images/naim-bin-hasan-portrait-480.webp', '/images/naim-bin-hasan-portrait-800.webp',
-  '/dev/images/naim-bin-hasan-web-developer-florida-480.webp'
+  '/images/naim-bin-hasan-portrait-480.webp', '/images/naim-bin-hasan-portrait-800.webp'
 ];
 
 self.addEventListener('install', e => {

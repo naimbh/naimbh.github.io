@@ -7,19 +7,21 @@ ErrorDocument 404 /404.html
 <IfModule mod_rewrite.c>
   RewriteEngine On
 
-  # Force https and the bare domain: http://, www. -> https://naimbh.com
-  RewriteCond %{HTTPS} off [OR]
-  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  # www.naimbh.com -> https://naimbh.com
+  RewriteCond %{HTTP_HOST} ^www\.naimbh\.com$ [NC]
   RewriteRule ^ https://naimbh.com%{REQUEST_URI} [L,R=301]
+
+  # Force https (any host)
+  RewriteCond %{HTTPS} off
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
   # Never serve hidden files (.git, .htaccess, .cpanel.yml...) except .well-known (SSL)
   RewriteRule (^|/)\.(?!well-known/) - [F,L]
 
-  # /dev -> /dev/
-  RewriteRule ^dev$ /dev/ [L,R=301]
-
-  # old address: /freelancer(/...) -> /dev(/...) permanently
-  RewriteRule ^freelancer(/.*)?$ /dev$1 [L,R=301]
+  # The developer profile lives at https://dev.naimbh.com
+  # (naimbh.com/dev/... is handled by dev/.htaccess; this catches /dev and /freelancer)
+  RewriteRule ^dev$ https://dev.naimbh.com/ [L,R=301]
+  RewriteRule ^freelancer(?:/(.*))?$ https://dev.naimbh.com/$1 [L,R=301]
 </IfModule>
 
 # Correct types for modern assets
