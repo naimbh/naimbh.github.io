@@ -15,6 +15,7 @@
     if(document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
   })();
 </script>
+<script>(function(h,l){if(/^(www\.)?naimbh\.com$/.test(h))l.replace('https://dev.naimbh.com'+l.pathname.replace(/^\/dev(?=\/|$)/,'')+l.search+l.hash)})(location.hostname,location);</script>
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('naim-theme');document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'))}catch(e){}</script>
 <title>Naim Bin Hasan | Full-Stack Web Developer (Laravel, Vue, PHP)</title>
 <meta name="description" content="Hire Naim Bin Hasan, a Top Rated full-stack web developer on Upwork (100% Job Success): custom Laravel, Vue.js &amp; PHP apps, dashboards and API integrations.">
@@ -531,13 +532,19 @@ section{ position:relative; padding:0 var(--pad); }
 .band{ padding-block:clamp(72px,9vw,128px); }
 .kicker{ font-family:var(--mono); font-size:14px; letter-spacing:.1em; color:var(--lime); margin:0 0 16px; }
 .kicker::before{ content:'// '; color:var(--ink-4); }
-h2{ font-weight:800; font-variation-settings:'wdth' 86; font-size:clamp(34px,5vw,62px); line-height:1; letter-spacing:-.04em; margin:0 0 16px; }
+h2, .sub h1{ font-weight:800; font-variation-settings:'wdth' 86; font-size:clamp(34px,5vw,62px); line-height:1; letter-spacing:-.04em; margin:0 0 16px; }
 .note{ color:var(--ink-2); max-width:58ch; margin:0 0 44px; font-size:18.5px; }
 .js .rv{ opacity:0; transform:translateY(16px) scale(.985); }
 .js .rv.in{ opacity:1; transform:none; transition:opacity .45s var(--ease) calc(var(--d,0s)*.6), transform .55s var(--snap) calc(var(--d,0s)*.6); }
 
 /* HERO */
 .hero{ padding-top:clamp(104px,12vw,150px); padding-bottom:clamp(48px,6vw,80px); }
+/* section pages (/portfolio/ ...) */
+main.sub > section:first-child{ padding-top:clamp(116px,12vw,160px); }
+.pg-more{ display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; padding-bottom:clamp(48px,6vw,80px); }
+.pg-more a{ display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border:1px solid var(--line); border-radius:99px; color:var(--ink); text-decoration:none; font-family:var(--mono); font-size:14px; transition:border-color .2s, color .2s; }
+.pg-more a:hover{ border-color:var(--lime); color:var(--lime); }
+.pg-more a.home{ color:var(--ink-2); }
 .hero-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(32px,5vw,64px); align-items:center; }
 @media(max-width:960px){ .hero-grid{ grid-template-columns:1fr; } }
 .avail{ display:inline-flex; flex-wrap:nowrap; max-width:100%; align-items:flex-start; line-height:1.5; gap:10px; font-family:var(--mono); font-size:13.5px; color:var(--ink-2); padding:8px 14px; border:1px solid var(--line); border-radius:99px; margin:0 0 26px; }
@@ -548,6 +555,7 @@ h1 .ln{ display:block; overflow:hidden; padding-bottom:.05em; }
 .js h1 .ln > span{ display:block; transform:translateY(105%); }
 .js h1 .ln > span.up{ transform:none; transition:transform .7s var(--snap) var(--d,0s); }
 h1 .hl{ color:var(--lime); }
+h1 .nm{ font-size:.5em; letter-spacing:-.03em; color:var(--ink-2); margin-bottom:.12em; }
 h1 .stk{ font-family:var(--mono); font-weight:500; font-size:.34em; letter-spacing:-.02em; color:var(--ink-2); display:block; margin-top:.35em; }
 h1 .stk b{ color:var(--violet); font-weight:500; } h1 .stk u{ text-decoration:none; color:var(--pink); }
 .intro{ color:var(--ink-2); font-size:clamp(18px,1.7vw,20px); max-width:52ch; margin:26px 0 0; }
@@ -678,8 +686,8 @@ h1 .stk b{ color:var(--violet); font-weight:500; } h1 .stk u{ text-decoration:no
 
 /* CONTACT */
 .final{ text-align:left; }
-.final h2{ font-size:clamp(42px,8vw,112px); line-height:.92; }
-.final h2 span{ color:var(--lime); }
+.final h2, .final h1{ font-size:clamp(42px,8vw,112px); line-height:.92; }
+.final h2 span, .final h1 span{ color:var(--lime); }
 .c-links{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin-top:40px; }
 .c-link{ display:flex; flex-direction:column; gap:6px; padding:24px; border-radius:18px; background:var(--card); border:1px solid var(--line-2); text-decoration:none; transition:transform .25s var(--snap), border-color .2s, background .2s; }
 .c-link:hover{ transform:translateY(-4px); border-color:var(--c); background:color-mix(in srgb,var(--c) 8%,var(--card)); }
@@ -709,7 +717,7 @@ footer{ padding:28px var(--pad) 36px; border-top:1px solid var(--line-2); }
   .nav{ gap:8px; padding-block:10px; }
   .band{ padding-block:46px; }
   .kicker{ font-size:12.5px; margin-bottom:10px; }
-  h2{ font-size:clamp(27px,7.8vw,34px); margin-bottom:10px; }
+  h2, .sub h1{ font-size:clamp(27px,7.8vw,34px); margin-bottom:10px; }
   .note{ font-size:15.5px; margin-bottom:22px; }
   .hero{ padding-top:84px; padding-bottom:28px; }
   h1{ font-size:clamp(38px,11vw,50px); }
@@ -754,7 +762,7 @@ footer{ padding:28px var(--pad) 36px; border-top:1px solid var(--line-2); }
   .step p{ font-size:13.5px; }
                   .faq summary{ font-size:16.5px; padding:14px 36px 14px 0; }
   .faq details p{ font-size:15px; margin-bottom:16px; }
-  .final h2{ font-size:clamp(36px,11vw,52px); }
+  .final h2, .final h1{ font-size:clamp(36px,11vw,52px); }
   .c-links{ grid-template-columns:1fr 1fr; gap:10px; margin-top:24px; }
   .c-link{ padding:14px; border-radius:14px; gap:3px; }
   .c-link b{ font-size:19px; }
@@ -800,16 +808,16 @@ html.lenis, html.lenis body{ height:auto; }
 
 <header>
 <nav class="nav" id="nav" aria-label="Main">
-  <a class="logo" href="/" aria-label="NaimBH — Naim Bin Hasan, freelance web developer"><span class="px" aria-hidden="true">&lt;/&gt;</span><span class="wm">Naim<b>BH</b></span><em>/dev</em></a>
+  <a class="logo" href="/" data-sec="top" aria-label="NaimBH — Naim Bin Hasan, freelance web developer"><span class="px" aria-hidden="true">&lt;/&gt;</span><span class="wm">Naim<b>BH</b></span><em>/dev</em></a>
   <div class="links" id="links">
-    <a href="#top">Home</a>
-    <a href="#experience">Experience</a>
-    <a href="#services">Services</a>
-    <a href="#work">Portfolio</a>
-    <a href="#reviews">Reviews</a>
-    <a href="#stack">Stack</a>
-    <a href="#process">Process</a>
-    <a href="#faq">FAQ</a>
+    <a href="/" data-sec="top">Home</a>
+    <a href="/experience/" data-sec="experience">Experience</a>
+    <a href="/services/" data-sec="services">Services</a>
+    <a href="/portfolio/" data-sec="work">Portfolio</a>
+    <a href="/reviews/" data-sec="reviews">Reviews</a>
+    <a href="/stack/" data-sec="stack">Stack</a>
+    <a href="/process/" data-sec="process">Process</a>
+    <a href="/faq/" data-sec="faq">FAQ</a>
     <a class="m-only" href="https://naimbh.com/" target="_blank" rel="noopener">Research site ↗</a>
   </div>
   <a class="back" href="https://naimbh.com/" target="_blank" rel="noopener" title="Naim Bin Hasan — research website">Research site ↗</a>
@@ -819,7 +827,7 @@ html.lenis, html.lenis body{ height:auto; }
     <span class="knob"></span>
   </button>
   <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
-  <a class="btn go sm" href="#contact">Hire me</a>
+  <a class="btn go sm" href="/contact/" data-sec="contact">Hire me</a>
 </nav>
 </header>
 
@@ -831,9 +839,10 @@ html.lenis, html.lenis body{ height:auto; }
       <div>
         <p class="avail"><i></i>Taking select projects · Top Rated on Upwork</p>
         <h1>
-          <span class="ln"><span data-line style="--d:.02s">Full-stack web</span></span>
-          <span class="ln"><span data-line style="--d:.09s">developer who <span class="hl">ships.</span></span></span>
-          <span class="ln"><span data-line style="--d:.16s"><span class="stk"><b>Laravel</b> · <u>Vue.js</u> · PHP · MySQL · APIs</span></span></span>
+          <span class="ln nm"><span data-line style="--d:0s">Naim Bin Hasan</span></span>
+          <span class="ln"><span data-line style="--d:.06s">Full-stack web</span></span>
+          <span class="ln"><span data-line style="--d:.12s">developer who <span class="hl">ships.</span></span></span>
+          <span class="ln"><span data-line style="--d:.18s"><span class="stk"><b>Laravel</b> · <u>Vue.js</u> · PHP · MySQL · APIs</span></span></span>
         </h1>
         <p class="intro">I'm <strong>Naim Bin Hasan</strong> — a freelance full-stack developer with <strong>100+ projects delivered</strong>, a <strong>100% Job Success</strong> score on Upwork and five-star client reviews. I build web apps, dashboards and real-time integrations that non-engineers can actually use — and I'm very good at <strong>vibe coding</strong>: AI-assisted building that gets a working version in front of you fast.</p>
         <div class="cta">
@@ -1143,6 +1152,15 @@ html.lenis, html.lenis body{ height:auto; }
     window.__lenis = lenis;
   }
 
+  /* nav links are real pages (/research/ ...); when that section is on this page, scroll to it instead */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[data-sec]'); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var el = document.getElementById(a.dataset.sec); if(!el) return;
+    e.preventDefault();
+    if(lenis) lenis.scrollTo(el, { offset: -70 }); else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    history.replaceState(null, '', a.dataset.sec === 'top' ? location.pathname : '#' + a.dataset.sec);
+  });
+
   /* ---------- hero photo: 3D tilt toward the cursor ---------- */
   if(!reduce && matchMedia('(pointer: fine)').matches){
     document.querySelectorAll('[data-tilt]').forEach(function(card){
@@ -1173,7 +1191,7 @@ html.lenis, html.lenis body{ height:auto; }
   });
 
   /* ProjectController.php: editable on desktop */
-  if(matchMedia('(pointer: fine)').matches){
+  if(matchMedia('(pointer: fine)').matches && $('#code')){
     var code = $('#code');
     try { code.contentEditable = 'plaintext-only'; } catch(err){ code.contentEditable = 'true'; }
     if(code.contentEditable !== 'plaintext-only') code.contentEditable = 'true';
@@ -1212,7 +1230,7 @@ html.lenis, html.lenis body{ height:auto; }
     }, 3000);
   })();
 
-  function heroIn(){ $$('[data-line]').forEach(function(el){ el.classList.add('up'); }); $('#code').classList.add('run'); }
+  function heroIn(){ $$('[data-line]').forEach(function(el){ el.classList.add('up'); }); var c = $('#code'); if(c) c.classList.add('run'); }
   requestAnimationFrame(heroIn); setTimeout(heroIn, 250);
 
   /* day / night — same preference key as the research site */
@@ -1234,8 +1252,8 @@ html.lenis, html.lenis body{ height:auto; }
 
   /* ---------- menu: highlight the section in view ---------- */
   (function(){
-    var links = Array.prototype.slice.call(document.querySelectorAll('#links a[href^="#"]'));
-    var map = {}; links.forEach(function(a){ var id = a.getAttribute('href').slice(1); (map[id] = map[id] || []).push(a); });
+    var links = Array.prototype.slice.call(document.querySelectorAll('#links a[data-sec]'));
+    var map = {}; links.forEach(function(a){ var id = a.dataset.sec; (map[id] = map[id] || []).push(a); });
     var secs = Object.keys(map).map(function(id){ return document.getElementById(id); }).filter(Boolean);
     if(!('IntersectionObserver' in window) || !secs.length) return;
     var obs = new IntersectionObserver(function(entries){
@@ -1290,6 +1308,7 @@ html.lenis, html.lenis body{ height:auto; }
     pager.innerHTML = h;
     if(scroll){ var w = document.getElementById('work'); if(window.__lenis) window.__lenis.scrollTo(w, { offset: -70 }); else w.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); }
   }
+  if(!pager) return;
   pager.addEventListener('click', function(e){
     var b = e.target.closest('button'); if(!b || b.disabled) return;
     page = parseInt(b.dataset.p, 10); render(true);

@@ -1236,7 +1236,7 @@ section{ position:relative; padding:0 var(--pad); }
   color:var(--txt-3); display:flex; align-items:center; gap:12px; margin:0 0 20px;
 }
 .eyebrow::after{ content:''; flex:1; height:1px; background:var(--line-2); }
-h2.sec{
+h2.sec, h1.sec{
   font-family:var(--display); font-weight:700; font-variation-settings:'wdth' 90;
   font-size:clamp(32px,4.8vw,60px); line-height:1.02; letter-spacing:-.035em; margin:0 0 14px;
 }
@@ -1249,6 +1249,12 @@ h2.sec{
 
 /* ============================================================ HERO */
 .hero{ padding-top:clamp(108px,13vw,160px); padding-bottom:clamp(56px,7vw,96px); }
+/* section pages (/research/ ...) */
+main.sub > .band:first-child{ padding-top:clamp(120px,12vw,168px); }
+.pg-more{ display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; padding-bottom:clamp(56px,7vw,96px); }
+.pg-more a{ display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border:1px solid var(--line); border-radius:99px; color:var(--txt); text-decoration:none; font-weight:600; font-size:15px; transition:border-color .2s, color .2s; }
+.pg-more a:hover{ border-color:var(--rsch); color:var(--rsch); }
+.pg-more a.home{ color:var(--txt-2); }
 .hero-grid{ display:grid; grid-template-columns:1.25fr .75fr; gap:clamp(28px,5vw,72px); align-items:center; }
 @media(max-width:700px){ .hero-grid{ grid-template-columns:1fr; } }
 @media(min-width:701px) and (max-width:1000px){ .hero-grid{ grid-template-columns:1.35fr .65fr; gap:32px; } .lede{ font-size:22px; } .hero-cta{ gap:10px; margin-top:28px; } .hero-cta .btn{ padding:11px 16px; font-size:12px; gap:8px; white-space:nowrap; } .hero-cta .btn .xl{ display:none; } }
@@ -1711,7 +1717,7 @@ html:has(.lb[open]){ overflow:hidden; }
   .nav{ gap:8px; padding-block:10px; }
   .band{ padding-top:46px; padding-bottom:46px; }
   .eyebrow{ font-size:11.5px; margin-bottom:12px; }
-  h2.sec{ font-size:clamp(27px,7.6vw,34px); margin-bottom:10px; }
+  h2.sec, h1.sec{ font-size:clamp(27px,7.6vw,34px); margin-bottom:10px; }
   .sec-note{ font-size:15.5px; margin-bottom:22px; }
   .agenda, .pgrid, .two{ gap:12px; }
   .pillar{ padding:18px 16px 16px 22px; border-radius:16px; }
@@ -1868,20 +1874,20 @@ html.lenis, html.lenis body{ height:auto; }
 
 <header>
 <nav class="nav" id="nav" aria-label="Main">
-  <a class="brand" href="#top">
+  <a class="brand" href="/" data-sec="top">
     <span class="sig" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     <b>Naim<span>BH</span></b><span class="sr">Naim Bin Hasan — home</span>
   </a>
   <div class="navlinks" id="navlinks">
-    <a href="#top">Home</a>
-    <a href="#research">Research</a>
-    <a href="#education">Education</a>
-    <a href="#work">Experience</a>
-    <a href="#writing">Writing</a>
-    <a href="#recognition">Awards</a>
-    <a href="#projects">Projects</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact">Contact</a>
+    <a href="/" data-sec="top">Home</a>
+    <a href="/research/" data-sec="research">Research</a>
+    <a href="/education/" data-sec="education">Education</a>
+    <a href="/experience/" data-sec="work">Experience</a>
+    <a href="/writing/" data-sec="writing">Writing</a>
+    <a href="/awards/" data-sec="recognition">Awards</a>
+    <a href="/projects/" data-sec="projects">Projects</a>
+    <a href="/gallery/" data-sec="gallery">Gallery</a>
+    <a href="/contact/" data-sec="contact">Contact</a>
   </div>
   <button class="tt" id="theme" role="switch" aria-checked="false" aria-label="Switch to day mode" title="Day / night">
     <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1Z"/></svg>
@@ -2586,6 +2592,15 @@ html.lenis, html.lenis body{ height:auto; }
     window.__lenis = lenis;
   }
 
+  /* nav links are real pages (/research/ ...); when that section is on this page, scroll to it instead */
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[data-sec]'); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    var el = document.getElementById(a.dataset.sec); if(!el) return;
+    e.preventDefault();
+    if(lenis) lenis.scrollTo(el, { offset: -84 }); else el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+    history.replaceState(null, '', a.dataset.sec === 'top' ? location.pathname : '#' + a.dataset.sec);
+  });
+
   /* ---------- hero photo: 3D tilt toward the cursor ---------- */
   if(!reduce && matchMedia('(pointer: fine)').matches){
     document.querySelectorAll('[data-tilt]').forEach(function(card){
@@ -2657,8 +2672,8 @@ html.lenis, html.lenis body{ height:auto; }
 
   /* ---------- menu: highlight the section in view ---------- */
   (function(){
-    var links = Array.prototype.slice.call(document.querySelectorAll('#navlinks a[href^="#"]'));
-    var map = {}; links.forEach(function(a){ var id = a.getAttribute('href').slice(1); (map[id] = map[id] || []).push(a); });
+    var links = Array.prototype.slice.call(document.querySelectorAll('#navlinks a[data-sec]'));
+    var map = {}; links.forEach(function(a){ var id = a.dataset.sec; (map[id] = map[id] || []).push(a); });
     var secs = Object.keys(map).map(function(id){ return document.getElementById(id); }).filter(Boolean);
     if(!('IntersectionObserver' in window) || !secs.length) return;
     var obs = new IntersectionObserver(function(entries){
@@ -2743,7 +2758,8 @@ html.lenis, html.lenis body{ height:auto; }
   }
 
   /* ---------- 9. gallery: filter + lightbox ---------- */
-  var gal = $('#gal'), items = $$('.g', gal), gchips = $$('.gal-bar .chip');
+  var gal = $('#gal'); if(!gal) return;
+  var items = $$('.g', gal), gchips = $$('.gal-bar .chip');
   $('#galMore').addEventListener('click', function(){ gal.classList.remove('collapsed'); });
   gchips.forEach(function(chip){
     chip.addEventListener('click', function(){
