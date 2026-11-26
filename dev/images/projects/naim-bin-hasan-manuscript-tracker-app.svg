@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Manuscript Tracker: papers, peer-review status and deadlines">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121826"/><stop offset="1" stop-color="#0A0E17"/></linearGradient>
+<radialGradient id="glow" cx=".15" cy=".05" r=".8"><stop offset="0" stop-color="#6366F1" stop-opacity=".32"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></radialGradient></defs>
+<rect width="640" height="360" fill="url(#bg)"/><rect width="640" height="360" fill="url(#glow)"/>
+<g transform="translate(40 30)"><rect width="560" height="306" rx="14" fill="#0E1420" stroke="#2A3346"/>
+<rect width="560" height="30" rx="14" fill="#151C2B"/><rect y="16" width="560" height="14" fill="#151C2B"/>
+<circle cx="18" cy="15" r="5" fill="#FF5F57"/><circle cx="34" cy="15" r="5" fill="#FEBC2E"/><circle cx="50" cy="15" r="5" fill="#28C840"/>
+<text x="280" y="19" fill="#8A93A8" font-size="11" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">Manuscript Tracker</text>
+<rect x="0" y="30" width="120" height="276" fill="#111827"/>
+<rect x="14" y="46" width="22" height="22" rx="6" fill="#6366F1"/><text x="44" y="61" fill="#E8ECF5" font-size="11" font-weight="700" font-family="Helvetica, Arial, sans-serif">Desk</text>
+<g font-size="10.5" font-family="Helvetica, Arial, sans-serif" fill="#8A93A8"><text x="20" y="96">Papers</text><text x="20" y="120">Journals</text><text x="20" y="144">Calls for papers</text><text x="20" y="168">Published</text><text x="20" y="192">Citations</text></g>
+<rect x="12" y="84" width="96" height="18" rx="5" fill="#6366F1" opacity=".18"/>
+<text x="140" y="62" fill="#E8ECF5" font-size="15" font-weight="700" font-family="Helvetica, Arial, sans-serif">Needs your attention</text>
+<g font-family="Helvetica, Arial, sans-serif">
+<g transform="translate(140 76)"><rect width="250" height="44" rx="9" fill="#151C2B" stroke="#263047"/><rect x="12" y="11" width="140" height="8" rx="4" fill="#CBD2E0"/><rect x="12" y="26" width="90" height="6" rx="3" fill="#5B6478"/><rect x="168" y="13" width="70" height="18" rx="9" fill="#F59E0B" opacity=".2"/><text x="203" y="26" fill="#FBBF24" font-size="9.5" font-weight="700" text-anchor="middle">REVISE</text></g>
+<g transform="translate(140 128)"><rect width="250" height="44" rx="9" fill="#151C2B" stroke="#263047"/><rect x="12" y="11" width="120" height="8" rx="4" fill="#CBD2E0"/><rect x="12" y="26" width="110" height="6" rx="3" fill="#5B6478"/><rect x="152" y="13" width="86" height="18" rx="9" fill="#38BDF8" opacity=".2"/><text x="195" y="26" fill="#7DD3FC" font-size="9.5" font-weight="700" text-anchor="middle">UNDER REVIEW</text></g>
+<g transform="translate(140 180)"><rect width="250" height="44" rx="9" fill="#151C2B" stroke="#263047"/><rect x="12" y="11" width="150" height="8" rx="4" fill="#CBD2E0"/><rect x="12" y="26" width="70" height="6" rx="3" fill="#5B6478"/><rect x="166" y="13" width="72" height="18" rx="9" fill="#22C55E" opacity=".2"/><text x="202" y="26" fill="#86EFAC" font-size="9.5" font-weight="700" text-anchor="middle">ACCEPTED</text></g>
+<g transform="translate(140 232)"><rect width="250" height="44" rx="9" fill="#151C2B" stroke="#263047"/><rect x="12" y="11" width="100" height="8" rx="4" fill="#CBD2E0"/><rect x="12" y="26" width="120" height="6" rx="3" fill="#5B6478"/><rect x="172" y="13" width="66" height="18" rx="9" fill="#A78BFA" opacity=".2"/><text x="205" y="26" fill="#C4B5FD" font-size="9.5" font-weight="700" text-anchor="middle">DRAFT</text></g>
+<text x="406" y="62" fill="#E8ECF5" font-size="13" font-weight="700">Review clocks</text>
+<g transform="translate(406 76)"><text y="10" fill="#8A93A8" font-size="9.5">Journal A · day 74 of ~90</text><rect y="16" width="138" height="7" rx="3.5" fill="#1F2937"/><rect y="16" width="113" height="7" rx="3.5" fill="#6366F1"/>
+<text y="44" fill="#8A93A8" font-size="9.5">Conference B · day 21 of ~60</text><rect y="50" width="138" height="7" rx="3.5" fill="#1F2937"/><rect y="50" width="48" height="7" rx="3.5" fill="#38BDF8"/></g>
+<text x="406" y="164" fill="#E8ECF5" font-size="13" font-weight="700">Deadlines</text>
+<g transform="translate(406 176)" font-size="9.5"><rect width="138" height="28" rx="7" fill="#151C2B"/><circle cx="12" cy="14" r="4" fill="#F43F5E"/><text x="24" y="17" fill="#CBD2E0">Revision due · 6 days</text>
+<rect y="36" width="138" height="28" rx="7" fill="#151C2B"/><circle cx="12" cy="50" r="4" fill="#FBBF24"/><text x="24" y="53" fill="#CBD2E0">Call for papers · 12 days</text>
+<rect y="72" width="138" height="28" rx="7" fill="#151C2B"/><circle cx="12" cy="86" r="4" fill="#22C55E"/><text x="24" y="89" fill="#CBD2E0">Camera-ready · 30 days</text></g>
+</g></g>
+</svg>

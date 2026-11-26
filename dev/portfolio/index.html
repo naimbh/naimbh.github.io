@@ -76,7 +76,7 @@
       "breadcrumb": {
         "@id": "https://dev.naimbh.com/portfolio/#breadcrumb"
       },
-      "dateModified": "2026-10-28"
+      "dateModified": "2026-11-26"
     },
     {
       "@type": "BreadcrumbList",
@@ -503,6 +503,8 @@ h1 .stk b{ color:var(--violet); font-weight:500; } h1 .stk u{ text-decoration:no
 .w-card:hover .shot img{ transform:scale(1.04); }
 .w-body .live{ display:inline-flex; margin-top:14px; font-family:var(--mono); font-size:13px; color:var(--c); text-decoration:none; border-bottom:1px solid color-mix(in srgb,var(--c) 40%,transparent); }
 .w-body .live:hover{ border-color:var(--c); }
+.w-body .links{ display:flex; flex-wrap:wrap; gap:6px 18px; margin-top:14px; }
+.w-body .links .live{ margin-top:0; }
 .f-chip .n{ opacity:.7; margin-left:4px; }
 .more-work{ margin-top:34px; padding:24px; border-radius:18px; border:1px dashed var(--line); }
 .more-work h3{ font-family:var(--mono); font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-3); margin:0 0 14px; font-weight:500; }
@@ -721,7 +723,8 @@ html.lenis, html.lenis body{ height:auto; }
     <p class="note pg-intro rv">Selected full-stack projects by Naim Bin Hasan, including live CMS websites for a Bangladeshi nonprofit (dohps.org) and a trilingual law firm (shaiderlaw.com), a scholarly journal platform, an EdTech SaaS, restaurant ordering with Stripe and DoorDash, and a real-time chat app.</p>
     <p class="note rv" style="--d:.08s">Full-stack builds from scratch — custom CMSs, SaaS platforms, payments, real-time apps and API integrations — for clients on Upwork, Fiverr and direct contracts.</p>
     <div class="filters rv" role="group" aria-label="Filter projects">
-      <button class="f-chip on" data-f="all" aria-pressed="true">All <span class="n">13</span></button>
+      <button class="f-chip on" data-f="all" aria-pressed="true">All <span class="n">15</span></button>
+      <button class="f-chip" data-f="oss" aria-pressed="false">Open source <span class="n">3</span></button>
       <button class="f-chip" data-f="cms" aria-pressed="false">CMS &amp; websites</button>
       <button class="f-chip" data-f="saas" aria-pressed="false">SaaS &amp; platforms</button>
       <button class="f-chip" data-f="commerce" aria-pressed="false">Payments &amp; e-commerce</button>
@@ -729,6 +732,18 @@ html.lenis, html.lenis body{ height:auto; }
     </div>
 
     <div class="work" id="workGrid">
+      <article class="w-card rv" data-f="oss saas app" style="--c:var(--violet)">
+        <figure class="shot"><img src="/images/projects/naim-bin-hasan-manuscript-tracker-app.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of Manuscript Tracker, a journal submission tracker built by Naim Bin Hasan"></figure>
+        <div class="w-body"><span class="tag">Open source · Desktop + web · 2026</span><h3>Manuscript Tracker — Journal Submission Tracker for Researchers</h3><p>One private place to follow every paper from draft to decision: submissions and editor decisions, review clocks, reviewer comments, revision deadlines, calls for papers ranked by fit, and citation counts. Ships as a self-hosted web app and an offline desktop app for macOS, Windows and Linux, with optional AI research that cites its sources.</p><div class="chips"><span>Desktop app</span><span>Offline-first</span><span>Optional AI</span><span>Auto-updates</span><span>MCP server</span></div><div class="links"><a class="live" href="https://manuscript-tracker.naimbh.com" target="_blank" rel="noopener">Live site ↗</a><a class="live" href="https://github.com/naimbh/manuscript-tracker-desktop/releases/latest" target="_blank" rel="noopener">Download the app ↗</a><a class="live" href="https://github.com/naimbh/manuscript-tracker-desktop" target="_blank" rel="noopener">Source ↗</a></div></div>
+      </article>
+      <article class="w-card rv" data-f="oss app" style="--c:var(--lime);--d:.05s">
+        <figure class="shot"><img src="/images/projects/naim-bin-hasan-pdf-accessibility-fixer.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of PDF Accessibility Fixer, built by Naim Bin Hasan"></figure>
+        <div class="w-body"><span class="tag">Open source · Accessibility · 2026</span><h3>PDF Accessibility Fixer</h3><p>A Claude Code skill that makes course PDFs readable by screen readers without changing how a single page looks: it adds tags, reading order, headings, alt text, a title and language, and an OCR layer for scans. Every page is checked pixel by pixel against the original. On one course it raised the Blackboard Ally score from 37% to 95% across 54 PDFs.</p><div class="chips"><span>Accessibility</span><span>PDF tagging</span><span>Alt text</span><span>OCR</span><span>MIT license</span></div><div class="links"><a class="live" href="https://github.com/naimbh/pdf-accessibility-fixer" target="_blank" rel="noopener">Source ↗</a></div></div>
+      </article>
+      <article class="w-card rv" data-f="oss app" style="--c:var(--amber);--d:.1s">
+        <figure class="shot"><img src="/images/projects/naim-bin-hasan-weatherfit-react-weather-app.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of WeatherFitMe, a weather and outfit app built by Naim Bin Hasan"></figure>
+        <div class="w-body"><span class="tag">Open source · Web app · 2026</span><h3>WeatherFitMe — What to Wear, Hour by Hour</h3><p>A free weather app that tells you what to wear: hour-by-hour outfits for wind, rain, snow and real feel, a character you can style, a morning briefing, heads-up alerts before the weather turns, and a spinning globe to pick any place. If one forecast service is down, it quietly falls back to the next of six.</p><div class="chips"><span>Installable web app</span><span>Hourly outfits</span><span>Six forecast sources</span><span>Interactive globe</span></div><div class="links"><a class="live" href="https://naimbh.github.io/weatherfitme/" target="_blank" rel="noopener">Open the app ↗</a><a class="live" href="https://github.com/naimbh/weatherfitme" target="_blank" rel="noopener">Source ↗</a></div></div>
+      </article>
       <article class="w-card rv" data-f="saas cms" style="--c:var(--lime)">
         <figure class="shot"><img src="/images/projects/naim-bin-hasan-dohps-nonprofit-cms.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of DOHPS — Nonprofit Website & CMS, built by Naim Bin Hasan"></figure>
         <div class="w-body"><span class="tag">Nonprofit CMS · Live</span><h3>DOHPS — Nonprofit Website &amp; CMS</h3><p>Full website and admin CMS for a Bangladeshi nonprofit (since 2008): online scholarship applications with review workflow, donation management, job postings, success stories, media library, homepage builder, multilingual content and a per-page SEO manager.</p><div class="chips"><span>CMS</span><span>Multilingual</span><span>Donations</span><span>Scholarship workflow</span><span>Per-page SEO</span></div><a class="live" href="https://dohps.org" target="_blank" rel="noopener">dohps.org ↗</a></div>
@@ -772,10 +787,6 @@ html.lenis, html.lenis body{ height:auto; }
       <article class="w-card rv" data-f="realtime saas" style="--c:var(--lime)">
         <figure class="shot"><img src="/images/projects/naim-bin-hasan-whatsapp-chat-calling-spa.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of WhatsApp Chat API & Browser Calling SPA, built by Naim Bin Hasan"></figure>
         <div class="w-body"><span class="tag">SaaS · Real-time</span><h3>WhatsApp Chat API &amp; Browser Calling SPA</h3><p>A multi-agent WhatsApp inbox with in-browser calling and a live statistics dashboard for an insurance company's operations team, synced across every agent.</p><div class="chips"><span>WhatsApp API</span><span>Twilio</span><span>Browser calling</span><span>Live dashboard</span><span>WebSockets</span></div></div>
-      </article>
-      <article class="w-card rv" data-f="app" style="--c:var(--amber);--d:.05s">
-        <figure class="shot"><img src="/images/projects/naim-bin-hasan-weatherfit-react-weather-app.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of WeatherFit — What to Wear, Hour by Hour, built by Naim Bin Hasan"></figure>
-        <div class="w-body"><span class="tag">Front-end app</span><h3>WeatherFit — What to Wear, Hour by Hour</h3><p>A weather app whose headline card shows what to wear hour by hour, with current conditions, an hourly chart and a ten-day outlook. No backend, no API key.</p><div class="chips"><span>PWA</span><span>Hourly forecasts</span><span>Mobile-first</span></div></div>
       </article>
       <article class="w-card rv" data-f="app" style="--c:var(--lime)">
         <figure class="shot"><img src="/images/projects/naim-bin-hasan-zeroewaste-pickup-requests.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of ZeroEWaste — E-Waste Pickup Requests, built by Naim Bin Hasan"></figure>
