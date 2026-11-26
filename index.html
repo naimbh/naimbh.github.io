@@ -389,7 +389,30 @@
         "propertyID": "ORCID",
         "value": "0009-0002-4930-7241",
         "url": "https://orcid.org/0009-0002-4930-7241"
-      }
+      },
+      "workExample": [
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "Manuscript Tracker (desktop)",
+          "codeRepository": "https://github.com/naimbh/manuscript-tracker-desktop",
+          "url": "https://manuscript-tracker.naimbh.com",
+          "description": "Offline-first desktop app for tracking manuscripts, journal submissions, peer review and deadlines.",
+          "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+          "author": {
+            "@id": "https://naimbh.com/#person"
+          }
+        },
+        {
+          "@type": "SoftwareSourceCode",
+          "name": "PDF Accessibility Fixer",
+          "codeRepository": "https://github.com/naimbh/pdf-accessibility-fixer",
+          "description": "Claude Code skill that makes PDFs accessible for screen readers and Blackboard Ally while keeping every page pixel-identical.",
+          "license": "https://opensource.org/license/mit",
+          "author": {
+            "@id": "https://naimbh.com/#person"
+          }
+        }
+      ]
     },
     {
       "@type": "ScholarlyArticle",
@@ -1587,6 +1610,8 @@ h1 .ln:last-child > span{
 .pj p{ font-size:15.5px; line-height:1.5; color:var(--txt-2); margin:0 0 12px; }
 .pj .stack{ margin-top:auto; }
 .pj-live{ align-self:flex-start; display:inline-block; margin-top:10px; font-family:var(--mono); font-size:12.5px; color:var(--c); text-decoration:none; border-bottom:1px solid color-mix(in srgb,var(--c) 40%,transparent); }
+.pj-links{ display:flex; flex-wrap:wrap; gap:6px 16px; margin-top:10px; }
+.pj-links .pj-live{ margin-top:0; }
 @media(max-width:600px){ .pj img{ aspect-ratio:16/9; } .pj-b{ padding:12px 14px 14px; } .pj h3{ font-size:17px; } .pj p{ font-size:14.5px; margin-bottom:10px; } }
 
 /* ============================================================ RESEARCH AGENDA */
@@ -2422,9 +2447,17 @@ html.lenis, html.lenis body{ height:auto; }
   <div class="wrap">
     <p class="eyebrow reveal">Systems I built</p>
     <h2 class="sec reveal" style="--d:.05s">Applied systems</h2>
-    <p class="sec-note reveal" style="--d:.1s">A few of the full-stack platforms I've shipped — custom CMSs, SaaS, payments and real-time apps. The full portfolio lives on my developer profile.</p>
+    <p class="sec-note reveal" style="--d:.1s">Open-source tools I build for researchers, and a few of the full-stack platforms I've shipped for clients. The full portfolio lives on my developer profile.</p>
     <div class="pjgrid">
-      <article class="pj reveal" style="--c:var(--eng)">
+      <article class="pj reveal" style="--c:var(--rsch)">
+        <img src="/images/projects/naim-bin-hasan-manuscript-tracker-app.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of Manuscript Tracker, a journal submission tracker built by Naim Bin Hasan">
+        <div class="pj-b"><span class="pj-tag">Open source · For researchers</span><h3>Manuscript Tracker</h3><p>Follow every paper from draft to decision: submissions, editor decisions, review clocks, revision deadlines, calls for papers and citations. A web app plus an offline desktop app for macOS, Windows and Linux.</p><div class="stack"><span>Laravel</span><span>Livewire</span><span>Desktop app</span><span>Optional AI</span></div><div class="pj-links"><a class="pj-live" href="https://manuscript-tracker.naimbh.com" target="_blank" rel="noopener">Live site ↗</a><a class="pj-live" href="https://github.com/naimbh/manuscript-tracker-desktop/releases/latest" target="_blank" rel="noopener">Download ↗</a><a class="pj-live" href="https://github.com/naimbh/manuscript-tracker-desktop" target="_blank" rel="noopener">Source ↗</a></div></div>
+      </article>
+      <article class="pj reveal" style="--c:var(--eng);--d:.05s">
+        <img src="/images/projects/naim-bin-hasan-pdf-accessibility-fixer.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of PDF Accessibility Fixer, built by Naim Bin Hasan">
+        <div class="pj-b"><span class="pj-tag">Open source · Accessibility</span><h3>PDF Accessibility Fixer</h3><p>Makes course PDFs readable by screen readers without changing a single pixel: tags, reading order, headings, alt text and OCR. It raised one course's Blackboard Ally score from 37% to 95% across 54 PDFs.</p><div class="stack"><span>Python</span><span>Claude Code</span><span>OCR</span><span>MIT</span></div><div class="pj-links"><a class="pj-live" href="https://github.com/naimbh/pdf-accessibility-fixer" target="_blank" rel="noopener">Source ↗</a></div></div>
+      </article>
+      <article class="pj reveal" style="--c:var(--labor);--d:.10s">
         <img src="/images/projects/naim-bin-hasan-dohps-nonprofit-cms.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of DOHPS — Nonprofit Website and CMS, built by Naim Bin Hasan">
         <div class="pj-b"><span class="pj-tag">Nonprofit CMS · Live</span><h3>DOHPS — Nonprofit Website &amp; CMS</h3><p>Scholarship applications with review workflow, donation management, job postings, media library, multilingual content and per-page SEO.</p><div class="stack"><span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>Translatable</span></div><a class="pj-live" href="https://dohps.org" target="_blank" rel="noopener">dohps.org ↗</a></div>
       </article>
@@ -2435,14 +2468,6 @@ html.lenis, html.lenis body{ height:auto; }
       <article class="pj reveal" style="--c:var(--eng);--d:.10s">
         <img src="/images/projects/naim-bin-hasan-edukit-college-counseling-saas.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of EduKit — College Counseling Tool, built by Naim Bin Hasan">
         <div class="pj-b"><span class="pj-tag">EdTech SaaS</span><h3>EduKit — College Counseling Tool</h3><p>Compares colleges by cutoffs, placements and fees, with subscription plans, coupons, Razorpay checkout, Google sign-in and PDF reports.</p><div class="stack"><span>Laravel</span><span>Inertia</span><span>Vue 3</span><span>Razorpay</span></div></div>
-      </article>
-      <article class="pj reveal" style="--c:var(--teach)">
-        <img src="/images/projects/naim-bin-hasan-ezorders-online-ordering-system.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of Ezorders — Restaurant Ordering, built by Naim Bin Hasan">
-        <div class="pj-b"><span class="pj-tag">Ordering &amp; delivery</span><h3>Ezorders — Restaurant Ordering</h3><p>Multi-store menus and modifiers, Stripe payments, Twilio verification, DoorDash dispatch and automatic kitchen-receipt printing.</p><div class="stack"><span>Laravel</span><span>Stripe</span><span>Twilio</span><span>DoorDash API</span></div></div>
-      </article>
-      <article class="pj reveal" style="--c:var(--labor);--d:.05s">
-        <img src="/images/projects/naim-bin-hasan-reopen-chat-realtime-rooms.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of reopen.chat — Live Chat Rooms, built by Naim Bin Hasan">
-        <div class="pj-b"><span class="pj-tag">Real-time app</span><h3>reopen.chat — Live Chat Rooms</h3><p>Public rooms, private messages, moderation with bans and blocks, custom themes, captcha sign-up and a JSON API.</p><div class="stack"><span>Laravel 11</span><span>Pusher</span><span>WebSockets</span><span>REST API</span></div></div>
       </article>
       <article class="pj reveal" style="--c:var(--teach);--d:.10s">
         <img src="/images/projects/naim-bin-hasan-law-firm-trilingual-cms.svg" width="640" height="360" loading="lazy" decoding="async" alt="Illustration of Law Firm — Syed Haider Ali and Associates, built by Naim Bin Hasan">
