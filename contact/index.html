@@ -1166,7 +1166,7 @@ html.lenis, html.lenis body{ height:auto; }
     function preload(p){ var im = new Image(); im.src = url(p); return im; }
     // fill the deck once the page has loaded so it never competes with the first paint
     window.addEventListener('load', function(){ set(i1, url(P[P.length - 1])); set(i2, url(P[P.length - 2])); preload(P[1]); });
-    if(reduce) return;
+    // with Reduce motion on, the photos still change, just as a plain swap every 5 s
     fig.addEventListener('pointerenter', function(){ hover = true; });
     fig.addEventListener('pointerleave', function(){ hover = false; });
     setInterval(function(){
@@ -1177,7 +1177,7 @@ html.lenis, html.lenis body{ height:auto; }
         // deck: the outgoing photo settles onto the pile (both already cached, so no flicker)
         i2.src = i1.src || url(P[i]); i2.classList.add('ok');
         i1.src = was; i1.classList.add('ok');
-        d1.classList.remove('drop'); void d1.offsetWidth; d1.classList.add('drop');
+        if(!reduce){ d1.classList.remove('drop'); void d1.offsetWidth; d1.classList.add('drop'); }
         // front: crossfade the new photo in over the current one
         xf.classList.add('reset'); xf.classList.remove('show'); xf.src = url(nx); void xf.offsetWidth; xf.classList.remove('reset');
         requestAnimationFrame(function(){ xf.classList.add('show'); });
@@ -1185,11 +1185,11 @@ html.lenis, html.lenis body{ height:auto; }
           front.removeAttribute('srcset'); front.src = url(nx); front.alt = nx.a;
           var done = function(){ xf.classList.add('reset'); xf.classList.remove('show'); };
           (front.decode ? front.decode().then(done, done) : done());
-        }, 1300);
+        }, reduce ? 0 : 1300);
         i = next; preload(P[(i + 1) % P.length]);
       }
       if(pre.complete) swap(); else { pre.onload = swap; pre.onerror = function(){}; }
-    }, 3000);
+    }, reduce ? 5000 : 3000);
   })();
 
   /* ---------- hero photo: rotating "Now" ticker ---------- */
