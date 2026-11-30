@@ -220,11 +220,6 @@
       <image:title>Wedding portrait of Naim Bin Hasan.</image:title>
       <image:caption>Wedding portrait of Naim Bin Hasan.</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://naimbh.com/images/gallery/naim-bin-hasan-wedding-day-bangladesh-1400.webp</image:loc>
-      <image:title>Naim Bin Hasan on his wedding day in Bangladesh.</image:title>
-      <image:caption>Naim Bin Hasan on his wedding day in Bangladesh.</image:caption>
-    </image:image>
   </url>
   <!-- section pages: tools/build_pages.py -->
   <url>
@@ -253,7 +248,7 @@
   </url>
   <url>
     <loc>https://naimbh.com/gallery/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://naimbh.com/images/gallery/naim-bin-hasan-syracuse-university-school-of-information-studies-1400.webp</image:loc>
       <image:title>Naim Bin Hasan at the Syracuse University School of Information Studies (iSchool)</image:title>
@@ -448,11 +443,6 @@
       <image:loc>https://naimbh.com/images/gallery/naim-bin-hasan-wedding-portrait-1400.webp</image:loc>
       <image:title>Wedding portrait of Naim Bin Hasan.</image:title>
       <image:caption>Wedding portrait of Naim Bin Hasan.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://naimbh.com/images/gallery/naim-bin-hasan-wedding-day-bangladesh-1400.webp</image:loc>
-      <image:title>Naim Bin Hasan on his wedding day in Bangladesh.</image:title>
-      <image:caption>Naim Bin Hasan on his wedding day in Bangladesh.</image:caption>
     </image:image>
   </url>
   <url>
