@@ -17,12 +17,15 @@
 - Upgrades, fixes and new features on existing applications
 
 ## Selected projects
-- DOHPS: nonprofit website and CMS
-- Scholarly journal platform
-- EduKit: college counseling tool
-- Ezorders: restaurant and catering ordering
-- reopen.chat: live chat rooms
-- Renewal: Salesforce contract manager
+- Manuscript Tracker: open-source journal submission tracker, as a web app and an offline desktop app (https://manuscript-tracker.naimbh.com, https://github.com/naimbh/manuscript-tracker-desktop)
+- PDF Accessibility Fixer: open-source Claude Code skill that makes PDFs accessible (https://github.com/naimbh/pdf-accessibility-fixer)
+- WeatherFitMe: open-source weather app that tells you what to wear (https://naimbh.github.io/weatherfitme/)
+- Mister Download Manager: contributor, with merged fixes and a modern interface on a fork (https://github.com/naimbh/misterdownloadmanager)
+- naimbh.com: open-source academic site and developer portfolio template (https://github.com/naimbh/naimbh.github.io)
+- GRAVITYbot: volunteer-first LLM summaries of LIGO's detector logbook for Gravity Spy (https://github.com/naimbh/GRAVITYbot/tree/volunteer-prompt)
+- DOHPS: nonprofit website, CMS and admin dashboard (https://dohps.org)
+- Syed Haider Ali & Associates: trilingual law-firm website (https://shaiderlaw.com)
+- Client builds: EduKit, Ezorders, reopen.chat, Renewal, Spitalis and a WhatsApp inbox with browser calling
 
 ## Pages
 - [Experience](https://dev.naimbh.com/experience/)

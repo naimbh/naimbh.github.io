@@ -30,7 +30,7 @@ The code is open source. If you're a **researcher who also builds software**, or
 
 **Developer portfolio**
 - Hero with an **editable code window** (`ProjectController.php`): visitors can type in it on desktop.
-- Portfolio of 15 projects, including open-source tools, with category filters and pagination. Each card has a custom SVG illustration instead of a client screenshot.
+- Portfolio of 17 projects with category filters: featured work shown with real screenshots in a browser frame, and compact cards for private client builds.
 - Client reviews, tech stack, a four-step process, and an FAQ.
 
 **Both sites**

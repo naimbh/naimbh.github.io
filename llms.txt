@@ -26,6 +26,13 @@
 - American Institute of Bangladesh Studies (AIBS) Fellowship (2025, $3,000).
 - FAU Graduate Thesis and Dissertation Scholarship (2025).
 
+## Software
+- Manuscript Tracker: open-source journal submission tracker for researchers, web and desktop (https://manuscript-tracker.naimbh.com).
+- PDF Accessibility Fixer: open-source tool that raised one Syracuse course's Blackboard Ally score from 37% to 95% (https://github.com/naimbh/pdf-accessibility-fixer).
+- GRAVITYbot: volunteer-first LLM summaries of LIGO's detector logbook (aLOG) for Gravity Spy volunteers (https://github.com/naimbh/GRAVITYbot/tree/volunteer-prompt).
+- Contributor to Mister Download Manager, an open-source download manager written in Rust (https://github.com/naimbh/misterdownloadmanager).
+- Full portfolio: https://dev.naimbh.com/portfolio/
+
 ## Pages
 - [Research interests](https://naimbh.com/research/)
 - [Education](https://naimbh.com/education/)
