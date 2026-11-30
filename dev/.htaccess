@@ -17,6 +17,9 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://dev.naimbh.com/$1 [L,R=301]
 
+  # Removed pages (services, process, FAQ) -> home
+  RewriteRule ^(services|process|faq)/?$ https://dev.naimbh.com/ [L,R=301]
+
   # Never serve hidden files except .well-known (SSL)
   RewriteRule (^|/)\.(?!well-known/) - [F,L]
 </IfModule>

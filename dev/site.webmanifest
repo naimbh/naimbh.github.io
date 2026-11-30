@@ -2,7 +2,7 @@
   "id": "/",
   "name": "NaimBH Dev",
   "short_name": "NaimBH Dev",
-  "description": "Naim Bin Hasan — full-stack web developer (Laravel, Vue.js, PHP). Portfolio, services and reviews.",
+  "description": "Naim Bin Hasan — full-stack web developer (Laravel, Vue.js, PHP). Technical portfolio: projects, stack and experience.",
   "lang": "en",
   "start_url": "/?source=pwa",
   "scope": "/",
