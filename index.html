@@ -355,6 +355,15 @@
         },
         {
           "@type": "Role",
+          "roleName": "Teaching Practicum (IST 840), accessible course materials",
+          "startDate": "2026",
+          "hasOccupation": {
+            "@type": "Occupation",
+            "name": "Teaching Practicum"
+          }
+        },
+        {
+          "@type": "Role",
           "roleName": "Lead Full-Stack Developer, Zilberman Insurance",
           "startDate": "2023",
           "endDate": "2023",
@@ -1525,6 +1534,10 @@ h1 .ln:last-child > span{
 .org-hd .uni .su{ color:var(--su); }
 .org-hd .uni .sub{ font-weight:400; color:var(--txt-3); font-size:.72em; margin-left:6px; letter-spacing:0; }
 .org-hd .yrs{ font-family:var(--mono); font-size:12.5px; color:var(--txt-3); letter-spacing:.04em; white-space:nowrap; }
+.term{ display:flex; align-items:center; gap:12px; margin:4px 0 14px; font:500 12px var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--su); }
+.term::after{ content:''; flex:1; height:1px; background:var(--line-2); }
+.term span{ padding:3px 10px; border-radius:99px; border:1px solid color-mix(in srgb,var(--su) 45%,transparent); background:color-mix(in srgb,var(--su) 9%,transparent); }
+.chain + .term{ margin-top:10px; }
 .chain{ list-style:none; margin:0; padding:0 0 0 26px; position:relative; }
 .chain::before{ content:''; position:absolute; left:7px; top:10px; bottom:22px; width:2px; border-radius:2px;
   background:linear-gradient(color-mix(in srgb,var(--txt-3) 55%,transparent), color-mix(in srgb,var(--txt-3) 15%,transparent)); }
@@ -2231,16 +2244,18 @@ html.lenis, html.lenis body{ height:auto; }
 
     <div class="codebook reveal" style="--d:.14s" role="group" aria-label="Filter experience by code">
       <span class="cb-lbl">Codes</span>
-      <button class="chip on" data-code="all" style="--c:var(--txt)" aria-pressed="true"><i></i>All <span class="n">8</span></button>
-      <button class="chip" data-code="eng" style="--c:var(--eng)" aria-pressed="false"><i></i>Software Dev <span class="n">5</span></button>
+      <button class="chip on" data-code="all" style="--c:var(--txt)" aria-pressed="true"><i></i>All <span class="n">9</span></button>
+      <button class="chip" data-code="eng" style="--c:var(--eng)" aria-pressed="false"><i></i>Software Dev <span class="n">6</span></button>
       <button class="chip" data-code="rsch" style="--c:var(--rsch)" aria-pressed="false"><i></i>Research <span class="n">4</span></button>
-      <button class="chip" data-code="teach" style="--c:var(--teach)" aria-pressed="false"><i></i>Teaching <span class="n">2</span></button>
+      <button class="chip" data-code="teach" style="--c:var(--teach)" aria-pressed="false"><i></i>Teaching <span class="n">3</span></button>
       <button class="chip" data-code="labor" style="--c:var(--labor)" aria-pressed="false"><i></i>Digital labor <span class="n">1</span></button>
     </div>
 
     <div id="entries">
       <section class="org-grp reveal">
         <header class="org-hd"><p class="uni"><span class="su">Syracuse University</span> <span class="sub">School of Information Studies (iSchool) · Syracuse, NY</span></p><span class="yrs">Fall 2026 — present</span></header>
+        <!-- one block per semester: add the newest term above this one -->
+        <p class="term"><span>Fall 2026</span></p>
         <ol class="chain">
           <li class="entry" data-codes="eng rsch" style="--n1:var(--eng);--n2:var(--rsch)">
             <h3 class="deg">Graduate Research Assistant</h3>
@@ -2251,6 +2266,11 @@ html.lenis, html.lenis body{ height:auto; }
             <h3 class="deg">Research Practicum — Student–AI Chatbot Interactions</h3>
             <ul class="meta"><li>Fall 2026</li><li>IST 810</li><li class="hi">~7,000 interactions</li></ul>
             <ul class="pts"><li>With the AI Programming Research Group and Dr. Kevin Crowston: analyzing student conversations with the AI tutor chatbot in IST 256, Syracuse's introductory Python course, across three semesters.</li><li>Testing whether <em>adaptive</em> help-seeking (asking the AI to explain) versus <em>executive</em> help-seeking (asking it to do the work) relates to learning — statistical, sequence and text analysis in R, toward a co-authored paper.</li></ul>
+          </li>
+          <li class="entry" data-codes="teach eng" style="--n1:var(--teach);--n2:var(--eng)">
+            <h3 class="deg">Teaching Practicum — Accessible Course Materials</h3>
+            <ul class="meta"><li>Fall 2026</li><li>IST 840</li><li class="hi">95% accessibility score</li><li class="hi">Rated exceptional</li></ul>
+            <ul class="pts"><li>With Dr. Jaime Banks: reviewed and remediated the PDF course materials for IST 375, raising the course's Blackboard Ally accessibility score to 95% using Ally, SensusAccess and other Syracuse University accessibility tools.</li><li>Went beyond the plan by building and publishing <a href="https://github.com/naimbh/pdf-accessibility-fixer" target="_blank" rel="noopener">PDF Accessibility Fixer</a>, an open-source Claude Code skill that automates common accessibility fixes, now being written up for iSchool faculty and students.</li></ul>
           </li>
         </ol>
       </section>
