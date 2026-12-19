@@ -12,7 +12,7 @@ Two fast, search-optimized personal sites in one repo, built with plain HTML, CS
 | ![](images/og/naim-bin-hasan-academic-site.jpg) | **[naimbh.com](https://naimbh.com)**: academic site | Research interests, education, experience, publications, awards, projects, photo gallery, contact |
 | ![](dev/images/naim-bin-hasan-web-developer-site.jpg) | **[dev.naimbh.com](https://dev.naimbh.com)**: developer portfolio | Experience, filterable project portfolio, past client feedback, stack, contact |
 
-I'm a PhD researcher in Information Science & Technology at the **Syracuse University iSchool**. I study AI and the future of work, human–computer interaction, digital labor and online freelancers, and ICT for development. I'm also a full-stack web developer (Laravel, Vue.js, PHP) with 100+ shipped projects. These sites present both sides.
+I'm a PhD researcher in Information Science & Technology at the **Syracuse University iSchool**. I study AI and the future of work, human–computer interaction, digital labor and online freelancers, and ICT for development. I'm also a full-stack web developer (Laravel, Vue.js, PHP) who freelanced on Upwork and Fiverr. These sites present both sides.
 
 The code is open source. If you're a **researcher who also builds software**, or a **grad student who wants a serious academic site without WordPress or a static-site generator**, fork it and make it yours.
 

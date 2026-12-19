@@ -1,11 +1,11 @@
 # Naim Bin Hasan, Full-Stack Developer: Technical Portfolio
 
-> Naim Bin Hasan is a PhD researcher in Information Science and Technology at Syracuse University and a full-stack web developer who has built 100+ projects since 2019. This site is his technical portfolio: open-source tools, research software and the web apps, SaaS products and CMS websites he built before his PhD. He is based in Syracuse, New York.
+> Naim Bin Hasan is a PhD researcher in Information Science and Technology at Syracuse University and a full-stack web developer who has been building software since 2019. This site is his technical portfolio: open-source tools, research software and the web apps, SaaS products and CMS websites he built before his PhD. He is based in Syracuse, New York.
 
 ## Experience
 - Research software and web tools, Syracuse University iSchool (Fall 2026 to present): interactive web tools and AI-supported learning resources for Gravity Spy / LIGO.
-- Lead Full-Stack Developer (promoted 2023) and Junior Web Developer (2020 to 2022), Zilberman Insurance, remote.
-- Freelance Full-Stack Developer, Upwork and Fiverr (2019 to 2023).
+- Freelance Full-Stack Developer for Zilberman Insurance, a long-term Upwork client (Sep 2020 to Jan 2023), remote.
+- Freelance Full-Stack Developer, Upwork and Fiverr (2019 to 2023): Top Rated on Upwork, Level 2 seller on Fiverr.
 - Lead Web Developer, AmaderKantho24, Dhaka, part-time (Jun 2019 to Jan 2020).
 
 ## Selected projects

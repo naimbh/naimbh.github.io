@@ -76,7 +76,7 @@
       "breadcrumb": {
         "@id": "https://naimbh.com/publications/#breadcrumb"
       },
-      "dateModified": "2026-10-28"
+      "dateModified": "2026-12-19"
     },
     {
       "@type": "BreadcrumbList",
@@ -1170,13 +1170,13 @@ html.lenis, html.lenis body{ height:auto; }
     <p class="eyebrow reveal">The record</p>
     <h1 class="sec reveal" style="--d:.05s">Publications and talks by Naim Bin Hasan</h1>
     <p class="sec-note pg-intro reveal">Naim Bin Hasan (cited as Hasan, N. B.) writes about AI, work and digital labor. His peer-reviewed article “AI Efficiency vs Human Empathy” appeared in Sociology Lens (Wiley) in 2025, and his 2026 master's thesis, “Trading Precarities,” studies how Bangladeshi freelancers use the digital economy amid local insecurity and AI disruption.</p>
-    <p class="sec-note reveal" style="--d:.1s">Four peer-reviewed journal articles, a master's thesis in the FAU permanent collection, a manuscript at revise-and-resubmit, and conference presentations, all since 2025. Selected work is listed below. Cited as <span class="intext">Hasan, N. B.</span> — e.g. <span class="intext">(Hasan, 2026)</span>.</p>
+    <p class="sec-note reveal" style="--d:.1s">Four peer-reviewed journal articles, two arXiv preprints, a master's thesis in the FAU permanent collection, three manuscripts under review, and conference presentations, all since 2025. Selected work is listed below. Cited as <span class="intext">Hasan, N. B.</span> — e.g. <span class="intext">(Hasan, 2026)</span>.</p>
 
     <article class="paper reveal" style="--c:var(--labor)">
       <span class="yr">2026</span>
       <span>
         <h3><a href="https://digitalcommons.fau.edu/etd_general/311" target="_blank" rel="noopener">Trading Precarities: How Bangladeshi Freelancers Leverage the Digital Economy Amid Local Insecurity and AI Disruption</a></h3>
-        <span class="venue">Master's thesis, Florida Atlantic University · <span class="doi">FAU Digital Commons ↗</span> <span class="intext">(Hasan, 2026)</span></span>
+        <span class="venue">Master's thesis, Florida Atlantic University · <span class="doi">FAU Digital Commons ↗</span> <span class="intext">(Hasan, 2026)</span> · cited in <em>Media Practice and Education</em></span>
         <button class="cite" data-cite="Hasan, N. B. (2026). Trading precarities: How Bangladeshi freelancers leverage the digital economy amid local insecurity and AI disruption [Master's thesis, Florida Atlantic University]. FAU Digital Commons. https://digitalcommons.fau.edu/etd_general/311">Copy citation</button>
       </span>
       <span class="pill">Thesis</span>
@@ -1192,13 +1192,33 @@ html.lenis, html.lenis body{ height:auto; }
       <span class="pill">Peer-reviewed</span>
     </article>
 
+    <article class="paper reveal" style="--c:var(--labor);--d:.08s">
+      <span class="yr">2026</span>
+      <span>
+        <h3><a href="https://arxiv.org/abs/2611.28377" target="_blank" rel="noopener">Using the Tool That Replaces You: Generative AI and the Adoption Bind among Bangladeshi Platform Freelancers</a></h3>
+        <span class="venue">arXiv preprint · <span class="doi">arXiv:2611.28377 ↗</span> <span class="intext">(Hasan, 2026)</span> · under review at <em>ACM AI Letters</em></span>
+        <button class="cite" data-cite="Hasan, N. B. (2026). Using the tool that replaces you: Generative AI and the adoption bind among Bangladeshi platform freelancers. arXiv. https://arxiv.org/abs/2611.28377">Copy citation</button>
+      </span>
+      <span class="pill">Preprint</span>
+    </article>
+
+    <article class="paper reveal" style="--c:var(--labor);--d:.1s">
+      <span class="yr">2026</span>
+      <span>
+        <h3><a href="https://arxiv.org/abs/2611.28365" target="_blank" rel="noopener">Who Gets Blamed for the Blackout? A Critical Incident Analysis of Clients, Reputation Systems, and Online Freelancers</a></h3>
+        <span class="venue">arXiv preprint · <span class="doi">arXiv:2611.28365 ↗</span> <span class="intext">(Hasan &amp; Hasan, 2026)</span></span>
+        <button class="cite" data-cite="Hasan, N. B., &amp; Hasan, F. B. (2026). Who gets blamed for the blackout? A critical incident analysis of clients, reputation systems, and online freelancers. arXiv. https://arxiv.org/abs/2611.28365">Copy citation</button>
+      </span>
+      <span class="pill">Preprint</span>
+    </article>
+
     <article class="paper reveal" style="--c:var(--eng);--d:.12s">
       <span class="yr">In review</span>
       <span>
         <h3>Survival or Transition? How AI Reconfigures Work, Control, and Inequality in the Global South</h3>
-        <span class="venue">Manuscript at revise-and-resubmit · Hasan, N. B.</span>
+        <span class="venue"><em>South Asia Research</em> · provisionally accepted in April 2026, now in review · Hasan, N. B.</span>
       </span>
-      <span class="pill">Revise &amp; resubmit</span>
+      <span class="pill">Under review</span>
     </article>
 
 
@@ -1373,7 +1393,7 @@ html.lenis, html.lenis body{ height:auto; }
   /* ---------- hero photo: rotating "Now" ticker ---------- */
   (function(){
     var el = document.getElementById('nowTxt'); if(!el || reduce) return;
-    var lines = ['analyzing 7,000 AI-tutor chats', "building tools for LIGO's Gravity Spy", 'studying AI & the future of work', 'writing code at Syracuse iSchool'], i = 0;
+    var lines = ['analyzing 11,300 AI-tutor messages', "building tools for LIGO's Gravity Spy", 'studying AI & the future of work', 'writing code at Syracuse iSchool'], i = 0;
     setInterval(function(){
       el.classList.add('out');
       setTimeout(function(){ i = (i + 1) % lines.length; el.textContent = lines[i]; el.classList.remove('out'); }, 350);

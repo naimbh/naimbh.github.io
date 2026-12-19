@@ -1,23 +1,23 @@
 {
  "https://dev.naimbh.com/": {
-  "date": "2026-11-30",
-  "hash": "b36f5a96f2a32e00d5cd9ed73deb01b88fd476d5"
+  "date": "2026-12-19",
+  "hash": "18e4b13d83770b95b7ad40ff7537973863bbd995"
  },
  "https://dev.naimbh.com/contact/": {
   "date": "2026-11-30",
   "hash": "5aebe3ed5114093472d68e71b2aa0f7dbe85cfb5"
  },
  "https://dev.naimbh.com/experience/": {
-  "date": "2026-11-30",
-  "hash": "07bf1547e9766a2f38478fa4436f984c947e43c5"
+  "date": "2026-12-19",
+  "hash": "7c86ee6acd4245c299c0fff193776f92d19fb2ea"
  },
  "https://dev.naimbh.com/faq/": {
   "date": "2026-10-28",
   "hash": "6ef830b495f3a421e7040565b6e47ad5e0952d3b"
  },
  "https://dev.naimbh.com/portfolio/": {
-  "date": "2026-11-30",
-  "hash": "9563c1f93dec00e7fa84fa39927f46a5106adc34"
+  "date": "2026-12-19",
+  "hash": "d7663d64e7a39788208f84687a0d2317548caf51"
  },
  "https://dev.naimbh.com/process/": {
   "date": "2026-10-28",
@@ -32,43 +32,43 @@
   "hash": "16db9cc1f78458d7b049d53fedbc29eb816d6477"
  },
  "https://dev.naimbh.com/stack/": {
-  "date": "2026-11-30",
-  "hash": "51c76807a638af1c72d1b20990836e16e54a3872"
+  "date": "2026-12-19",
+  "hash": "21d6f12b79ae5fee575290f04a0ba06e51d42211"
  },
  "https://naimbh.com/": {
-  "date": "2026-11-30",
-  "hash": "c9bfa43a3fece224f4cd83aa2d9454a1305cb8a9"
+  "date": "2026-12-19",
+  "hash": "502d87d143bf35c301558d987f5ef80359696a50"
  },
  "https://naimbh.com/awards/": {
-  "date": "2026-10-28",
-  "hash": "59fba6591112bb71a8e7cb8fa8f52d2c1a995edf"
+  "date": "2026-12-19",
+  "hash": "3f87a40da64f64ae2cb5fa7694405b5165c4eede"
  },
  "https://naimbh.com/contact/": {
   "date": "2026-11-30",
   "hash": "773de6edc863f5d9b3d7a4e9c4f0986a12e96d99"
  },
  "https://naimbh.com/education/": {
-  "date": "2026-10-28",
-  "hash": "f4997812ce34b89d0758d32e69bdf34dbc3fa5de"
+  "date": "2026-12-19",
+  "hash": "93a296f51f2ceb99fa7a631cb1777df6164ce038"
  },
  "https://naimbh.com/experience/": {
-  "date": "2026-11-29",
-  "hash": "edb75a3f9994a635736bb3142cdcf7436693f609"
+  "date": "2026-12-19",
+  "hash": "3263572dc5fc70985d17b7a26576266b57be429e"
  },
  "https://naimbh.com/gallery/": {
   "date": "2026-11-29",
   "hash": "571d71e6213429defe4aa628efd60e5694736f1d"
  },
  "https://naimbh.com/projects/": {
-  "date": "2026-11-30",
-  "hash": "509b47cbfc4988f7062c2acdd33588a9db194dc3"
+  "date": "2026-12-19",
+  "hash": "83162969d5399f9aa8ec95aceeb99579821b9340"
  },
  "https://naimbh.com/publications/": {
-  "date": "2026-10-28",
-  "hash": "f8725db959e079e2ca094a95b904c9b43fd43879"
+  "date": "2026-12-19",
+  "hash": "ed4b264f143d5f82911592c0619f4c156ac2ce2a"
  },
  "https://naimbh.com/research/": {
-  "date": "2026-10-28",
-  "hash": "5b63d83a49542c662dd236b392cbc403d0cc85ca"
+  "date": "2026-12-19",
+  "hash": "732455fd7857e30325535a00384be48a57e96121"
  }
 }

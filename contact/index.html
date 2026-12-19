@@ -1289,7 +1289,7 @@ html.lenis, html.lenis body{ height:auto; }
   /* ---------- hero photo: rotating "Now" ticker ---------- */
   (function(){
     var el = document.getElementById('nowTxt'); if(!el || reduce) return;
-    var lines = ['analyzing 7,000 AI-tutor chats', "building tools for LIGO's Gravity Spy", 'studying AI & the future of work', 'writing code at Syracuse iSchool'], i = 0;
+    var lines = ['analyzing 11,300 AI-tutor messages', "building tools for LIGO's Gravity Spy", 'studying AI & the future of work', 'writing code at Syracuse iSchool'], i = 0;
     setInterval(function(){
       el.classList.add('out');
       setTimeout(function(){ i = (i + 1) % lines.length; el.textContent = lines[i]; el.classList.remove('out'); }, 350);
